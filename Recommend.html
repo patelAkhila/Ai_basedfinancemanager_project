@@ -1,0 +1,134 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Finance Manager</title>
+  <meta content="" name="descriptison">
+  <meta content="" name="keywords">
+  <!-- Favicons -->
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <link href="{% static 'CSS/assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/icofont/icofont.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/boxicons/css/boxicons.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/venobox/venobox.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/animate.css/animate.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/remixicon/remixicon.css' %}" rel="stylesheet" type="text/css" media="screen" />
+   <link href="{% static 'CSS/assets/vendor/owl.carousel/assets/owl.carousel.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+
+    <link href="{% static 'CSS/assets/css/style.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <!-- Template Main CSS File -->
+ 
+ <style>
+body {
+  background-image: url("{% static 'images/back.jpg' %}");
+}
+</style>
+<script LANGUAGE="Javascript" >
+function validate(){
+	var x=document.forms["f1"]["t1"].value;
+	
+	if(x == null || x==""){
+		window.alert("Please choose date");
+		document.f1.t1.focus();
+		return false;
+	}
+	
+	return true;
+}	
+	
+	</script>
+</head>
+
+<body>
+
+  <!-- ======= Top Bar ======= -->
+  <div id="topbar" class="d-none d-lg-flex align-items-center fixed-top">
+    <div class="container d-flex">
+      <div class="contact-info mr-auto">
+      </div>
+     
+    </div>
+  </div>
+
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center">
+
+      <h3 class="logo mr-auto"><a href="#"><h5>AI-Based Personal Finance Manager</h5></a></h3>
+      
+      <a href="{% url 'LoadDataset' %}" class="appointment-btn scrollto">Load & Process Dataset</a>
+	 <a href="{% url 'Clustering' %}" class="appointment-btn scrollto">K-means Clustering</a>
+	 <a href="{% url 'RunLSTM' %}" class="appointment-btn scrollto">LSTM Spending</a>
+	 <a href="{% url 'Recommend' %}" class="appointment-btn scrollto">Recommend Budget</a>
+	 <a href="{% url 'Feedback' %}" class="appointment-btn scrollto">Feedback</a>
+      <a href="{% url 'index' %}" class="appointment-btn scrollto">Logout</a>
+
+    </div>
+  </header><!-- End Header -->
+
+   
+  
+
+  <!-- Template Main JS File -->
+  <script src="{% static 'CSS/assets/js/main.js' %}"></script>
+  <br/><br/><br/><br/><br/>
+  <form name="f1" method="post" action="{% url 'RecommendAction' %}" OnSubmit="return validate(this)">
+	{% csrf_token %}
+		<!-- start content -->
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="{% static 'images/tra.jpg' %}" alt="" width="800" height="200" /></center></div>
+			<br/><br/>
+			<div class="flower"><center>
+			<font size="4" align="center" color="white">
+			Investment & Budget Recommendation Page</font></div>
+			
+		
+			<center><font face="verdana" color="white">{{ data|safe }}</center></font>
+		<br/>
+			<table align="center">
+<tr><td><font size="3" color="white">Choose&nbsp;Month</td><td><input type="date" name="t1" size="30"/></td></tr>
+
+</td></tr>
+
+</td></tr>
+<tr><td></td><td><input type="submit" value="Submit"></td>
+</td></tr></table>
+</form>
+			</table>
+			</center><br /><div class="post">
+				
+				<div class="entry">
+					
+				</div>
+			</div>
+		</div>
+		<!-- end content -->
+		<!-- start sidebars -->
+		
+		<!-- end sidebars -->
+		<div style="clear: both;">&nbsp;</div>
+	</div>
+	<!-- end page -->
+</div>
+</body>
+</html>
+
+

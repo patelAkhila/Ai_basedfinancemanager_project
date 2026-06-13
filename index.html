@@ -1,0 +1,76 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Finance Manager</title>
+  <meta content="" name="descriptison">
+  <meta content="" name="keywords">
+  <!-- Favicons -->
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <link href="{% static 'CSS/assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/icofont/icofont.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/boxicons/css/boxicons.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/venobox/venobox.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/animate.css/animate.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <link href="{% static 'CSS/assets/vendor/remixicon/remixicon.css' %}" rel="stylesheet" type="text/css" media="screen" />
+   <link href="{% static 'CSS/assets/vendor/owl.carousel/assets/owl.carousel.min.css' %}" rel="stylesheet" type="text/css" media="screen" />
+
+    <link href="{% static 'CSS/assets/css/style.css' %}" rel="stylesheet" type="text/css" media="screen" />
+  <!-- Template Main CSS File -->
+ 
+ <style>
+body {
+  background-image: url("{% static 'images/back.jpg' %}");
+}
+</style>
+</head>
+
+<body>
+
+  <!-- ======= Top Bar ======= -->
+  <div id="topbar" class="d-none d-lg-flex align-items-center fixed-top">
+    <div class="container d-flex">
+      <div class="contact-info mr-auto">
+      </div>
+     
+    </div>
+  </div>
+
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center">
+
+      <h1 class="logo mr-auto"><a href="index"><h5>AI-Based Personal Finance Manager</h5></a></h1>
+      
+      
+	 <a href="{% url 'index' %}" class="appointment-btn scrollto">Home</a>
+      <a href="{% url 'UserLogin' %}" class="appointment-btn scrollto">User Login</a>
+	  <a href="{% url 'Register' %}" class="appointment-btn scrollto">New User Signup Here</a>
+	
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container">
+      <h3>Welcome to  Finance Manager</h3>
+      
+      <a href="{% url 'index' %}" class="btn-get-started scrollto">Get Started</a>
+    </div>
+  
+
+<!-- Template Main JS File -->
+  <script src="{% static 'CSS/assets/js/main.js' %}"></script>
+  <br/><br/><br/><br/><br/>
+  
+		<!-- start content -->
+		<img src="{% static 'images/tra.jpg' %}" alt="" width="800" height="200" /></center></div>
+			<br/><br/>
+</body>
+
+</html>
